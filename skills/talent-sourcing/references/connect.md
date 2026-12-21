@@ -15,9 +15,6 @@ Never ask the user to paste the key into chat. They put it in the command or con
 ## 2. REST
 If MCP is not possible, the user sets `ZLIPTAL_API_KEY` in their environment. Call `https://zliptal.com/api/v1/…` with `Authorization: Bearer $ZLIPTAL_API_KEY`. See `api.md`.
 
-## 3. The `zliptal` CLI (optional)
-If the user already has the CLI (`zliptal whoami --json`), it works too: use `--json`, read the exit code, and pass `--max-credits` with the number you quoted when no terminal is attached.
-
 ## Errors → what to say
 
 | Code | Meaning | Say |

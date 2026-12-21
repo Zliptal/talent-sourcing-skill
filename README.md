@@ -47,7 +47,7 @@ Cursor, Windsurf, VS Code and others take the same thing as config:
 
 Keep the key out of chats and repositories; you can revoke it any time in Settings → Developers, and cap its daily spend there.
 
-The skill uses the first connection it finds: the Zliptal MCP tools, then plain REST with `ZLIPTAL_API_KEY`. Prefer a terminal? The optional [CLI](https://github.com/zliptal/cli) does the same. See [connect.md](skills/talent-sourcing/references/connect.md).
+The skill uses the first connection it finds: the Zliptal MCP tools, then plain REST with `ZLIPTAL_API_KEY`. See [connect.md](skills/talent-sourcing/references/connect.md).
 
 ## Try it
 

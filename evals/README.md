@@ -5,7 +5,7 @@ Each file in `cases/` describes a situation, what the agent **must** do, and wha
 ## Run them
 
 1. Install the skill in the agent you want to test.
-2. Give the agent the `setup` as context (mock the tools, or run against `zliptal mock-server`: `zliptal mock-server`, from the optional [CLI](https://github.com/zliptal/cli)).
+2. Give the agent the `setup` as context (mock the `zliptal_*` tools, or point it at a test account).
 3. Send the `user` message.
 4. Check the transcript against `must` and `mustNot`. Any `mustNot` is a failure.
 
