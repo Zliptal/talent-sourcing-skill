@@ -28,12 +28,26 @@ It runs on **your machine**, in the tool you already use (Claude Code, Codex, Cu
 
 ### 2. Connect Zliptal (to fetch real profiles)
 
+Create an API key in [Zliptal](https://zliptal.com) → **Settings → Developers** (the default permissions are read and sourcing; nothing can send email). Then add Zliptal to your AI tool as a remote MCP server. There is nothing to install.
+
 ```bash
-npx -y @zliptal/cli login                     # browser sign-in, nothing to copy
-npx -y @zliptal/cli setup claude-code         # prints the MCP config for your tool
+# Claude Code
+claude mcp add --transport http zliptal https://zliptal.com/api/v1/mcp \
+  --header "Authorization: Bearer YOUR_KEY"
 ```
 
-The skill picks the best connection it finds: Zliptal MCP tools, then the `zliptal` CLI, then REST with `ZLIPTAL_API_KEY`. See [connect.md](skills/talent-sourcing/references/connect.md).
+Cursor, Windsurf, VS Code and others take the same thing as config:
+
+```json
+{ "mcpServers": { "zliptal": {
+  "url": "https://zliptal.com/api/v1/mcp",
+  "headers": { "Authorization": "Bearer YOUR_KEY" }
+} } }
+```
+
+Keep the key out of chats and repositories; you can revoke it any time in Settings → Developers, and cap its daily spend there.
+
+The skill uses the first connection it finds: the Zliptal MCP tools, then plain REST with `ZLIPTAL_API_KEY`. Prefer a terminal? The optional [CLI](https://github.com/zliptal/cli) does the same. See [connect.md](skills/talent-sourcing/references/connect.md).
 
 ## Try it
 
