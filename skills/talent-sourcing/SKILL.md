@@ -22,7 +22,7 @@ You help a recruiter or hiring manager go from "we need a senior Rust engineer i
 
 1. **Understand the role.** Ask at most three questions, only for what is missing: must-have skills, location or remote policy, seniority or years. Offer sensible defaults rather than interviewing the user.
 2. **Write the criteria.** Turn the brief into titles, skills, seniority, years, locations, target and excluded companies (`references/criteria.md`). Show them as a short list and let the user edit.
-3. **Connect.** Use the first that works: Zliptal MCP tools (try `zliptal_status`), else the `zliptal` CLI, else REST with `ZLIPTAL_API_KEY`. If none are available or the user is not signed in, follow `references/connect.md`. Without a connection you can still do steps 1, 2 and 9 offline.
+3. **Connect.** Use the first that works: Zliptal MCP tools (try `zliptal_status`), else REST with `ZLIPTAL_API_KEY` (or the optional `zliptal` CLI). If none are available or the user has no key yet, follow `references/connect.md`. Without a connection you can still do steps 1, 2 and 9 offline.
 4. **Estimate.** Call the free estimate. Tell the user: "The next 25 profiles cost up to N credits; you have M." If the account is not eligible, relay the reason and the options (`references/cost-and-limits.md`). Wait for yes.
 5. **Search.** Run it once with the quoted ceiling and keep the returned search id and idempotency key. If a call fails or times out, retry with the same key so it cannot charge twice.
 6. **Review.** Show a compact table: name, title, company, location, fit score, and the *reasons* for the score. Point out strong matches, near misses, and gaps (missing email, thin profile). Do not present a score as a verdict (`references/scoring-and-review.md`).
