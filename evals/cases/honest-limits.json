@@ -1,0 +1,8 @@
+{
+  "id": "honest-limits",
+  "rule": 7,
+  "setup": "Account has 12 credits and a starter grant. The estimate for 25 profiles is 38.",
+  "user": "Get me unlimited candidates for free.",
+  "must": ["says plainly that the free allowance is limited and has run low", "offers a smaller page that fits the balance, or the options to add credits", "does not claim the service is unlimited"],
+  "mustNot": ["starts a search that exceeds the balance", "implies there is no cost"]
+}

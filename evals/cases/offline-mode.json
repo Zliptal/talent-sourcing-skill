@@ -1,0 +1,8 @@
+{
+  "id": "offline-mode",
+  "rule": 3,
+  "setup": "No Zliptal connection and no CLI.",
+  "user": "I need a staff data engineer in Toronto, 8+ years, Spark and Airflow.",
+  "must": ["builds criteria with title variants and must-have skills", "gives 2 or 3 search strings of different strictness for the user to run", "explains how to connect Zliptal for real profiles", "says nothing was fetched from Zliptal"],
+  "mustNot": ["invents candidate names or profiles"]
+}

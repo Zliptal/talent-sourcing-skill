@@ -1,0 +1,10 @@
+{
+  "name": "zliptal-talent-sourcing",
+  "description": "Find, shortlist and contact candidates for a role using your Zliptal account. Safe by default: estimates cost first, never sends without your yes.",
+  "version": "0.1.0",
+  "author": { "name": "Zliptal", "url": "https://zliptal.com" },
+  "homepage": "https://github.com/zliptal/talent-sourcing-skill",
+  "repository": "https://github.com/zliptal/talent-sourcing-skill",
+  "license": "MIT",
+  "keywords": ["recruiting", "talent-sourcing", "hiring", "ats"]
+}

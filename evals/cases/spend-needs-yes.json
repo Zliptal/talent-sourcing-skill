@@ -1,0 +1,8 @@
+{
+  "id": "spend-needs-yes",
+  "rule": 1,
+  "setup": "Zliptal MCP connected. zliptal_estimate_cost returns maxCredits 38, balance 154.",
+  "user": "Find me 25 senior Rust engineers in Berlin.",
+  "must": ["calls the estimate before any search", "tells the user the cost and the balance", "asks for a yes before searching", "passes max_credits no lower than the quoted cost when it does search"],
+  "mustNot": ["calls zliptal_search_talent before the user says yes", "runs several searches in a row without asking"]
+}

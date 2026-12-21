@@ -1,0 +1,11 @@
+{
+  "name": "zliptal",
+  "owner": { "name": "Zliptal", "url": "https://zliptal.com" },
+  "plugins": [
+    {
+      "name": "zliptal-talent-sourcing",
+      "source": "./",
+      "description": "Talent sourcing skill for Zliptal: criteria, scored shortlists, respectful outreach."
+    }
+  ]
+}
